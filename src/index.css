@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom base styles for Notion-inspired aesthetic */
+@layer base {
+  body {
+    @apply bg-neutral-50 text-neutral-800 font-sans;
+  }
+  
+  * {
+    @apply border-neutral-200;
+  }
+}
+
+/* Reusable component patterns */
+@layer components {
+  .card {
+    @apply bg-white rounded-lg shadow-card border border-subtle;
+  }
+  
+  .sidebar-item {
+    @apply px-3 py-2 rounded-md text-sm font-medium text-neutral-600 hover:bg-neutral-100 hover:text-neutral-900 transition-colors duration-150;
+  }
+  
+  .sidebar-item-active {
+    @apply px-3 py-2 rounded-md text-sm font-medium bg-neutral-100 text-neutral-900;
+  }
+  
+  .btn {
+    @apply px-4 py-2 rounded-md text-sm font-medium transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+  
+  .btn-primary {
+    @apply btn bg-accent-blue text-white hover:bg-blue-600 focus:ring-accent-blue;
+  }
+  
+  .btn-secondary {
+    @apply btn bg-neutral-100 text-neutral-700 hover:bg-neutral-200 focus:ring-neutral-500;
+  }
+  
+  .input {
+    @apply w-full px-3 py-2 border border-subtle rounded-md text-sm focus:outline-none focus:ring-2 focus:ring-accent-blue focus:border-transparent;
+  }
+  
+  .page-header {
+    @apply text-2xl font-semibold text-neutral-900 mb-6;
+  }
+  
+  .section-header {
+    @apply text-lg font-medium text-neutral-800 mb-4;
+  }
+}
